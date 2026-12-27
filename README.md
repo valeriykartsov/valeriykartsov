@@ -1,5 +1,5 @@
 
-# Валерий Карцов
+# <img src="https://api.iconify.design/material-symbols/square.svg?color=%23D94B4B" width="22" alt=""> Валерий Карцов
 
 ### Implementation & Integration Engineer · Applied AI · Product Engineering
 
